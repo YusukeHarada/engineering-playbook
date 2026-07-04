@@ -10,7 +10,10 @@ Excel管理からの脱却（Docs-as-Code / チケット駆動開発への移行
   - 基本原則（Docs-as-Code / シフトレフト / Fact-Driven）
   - 階層別フレームワーク適用マップ（マネジメント層 / 現場実務層）
   - 管理職と現場を繋ぐ「3つの共通言語」
+  - 場面別トリガー早見表
+  - 効果測定指標（KPI）
   - プロセス移行・展開ロードマップ
+- [`docs/glossary.md`](docs/glossary.md) — 略語・用語集
 - [`CLAUDE.md`](CLAUDE.md) — Claude Code向けのリポジトリ運用ガイド
 
 ## 対象読者
